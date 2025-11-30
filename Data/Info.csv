@@ -1,0 +1,14 @@
+﻿Datei;Messgröße;Name in Daten;Einheit
+WP_height_diam_IR_pigments.csv;Wasser Potential;water_potential_MPa;#NAME?
+;Baumhöhe;height_cm;cm
+;Baumdurchmesser;diameter_mm;mm
+;Blatttemperatur (Infarot);leaf_temp_C;°C
+;Chlorophyll Content Index;CCI;dimensionless
+;Anthocyanin Reflectance Index;ARI1;dimensionless
+;Carotenoid Reflectance Index;CRI1;dimensionless
+Licor.csv;Photosynthese;A;µmol m⁻² s⁻¹
+;Transpiration;E;mol m⁻² s⁻¹
+;stomatal conductance;gsw;mol m⁻² s⁻¹
+Osmometer.csv;gemessenes osmotisches Potential;osmotic_potential_mmol.kg;mmol kg⁻¹
+;Temperatur Gerät;temperature_C;°C
+;umgerechnetes osmotisches Potential;osmotic_potential_MPa;MPa

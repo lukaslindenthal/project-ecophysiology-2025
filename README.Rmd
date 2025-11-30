@@ -1,0 +1,77 @@
+## Greenhouse Drought Experiment – Analysis Repository
+
+This repository contains all R scripts and data used for our project in the Ecophysiology Course 2025 at KIT Campus Alpin.
+
+The project comprises a drought–rewatering experiment on *Abies alba* and *Quercus petraea*. The project focuses on physiological and morphological responses to drought, including gas exchange, osmotic potential, pigments, water relations, meteorology, and multivariate patterns (PCA).
+
+---
+
+### Repository structure
+
+#### **1. `Licor/`**
+Analysis of gas-exchange measurements (LI-6800):
+- Net assimilation (A\(_\text{net}\))
+- Stomatal conductance (Gs)
+- Transpiration (E)
+
+---
+
+### **2. `Meteo_combined/`**
+Scripts for handling meteorological data recorded in the greenhouse:
+- Air temperature  
+- PAR  
+- Relative humidity  
+
+---
+
+#### **3. `osmotic_potential/`**
+Analysis of osmotic potential:
+- Data import and cleaning  
+- Wilcoxon tests  
+- Boxplots for Stress vs. Recovery  
+
+---
+
+#### **4. `height_diameter_analysis/`**
+Evaluation of:
+- Height growth  
+- Stem diameter changes  
+
+---
+
+#### **5. `waterpotential/`**
+Analysis of water potential:
+- Pre-dawn and midday water potential  
+- Harmonized outputs used in the joint figures and PCA
+
+---
+
+#### **6. `pca/`**
+Principal Component Analysis combining:
+- Gas exchange variables  
+- Water potential metrics  
+- Osmotic potential  
+- Pigment indices  
+- Meteorological data  
+
+---
+
+### Data
+All measurement data are stored in the `Data/` folder.  
+Raw datasets are preserved; cleaned/merged versions are created within each script.
+
+---
+
+### Reproducibility
+The project uses **R 4.3.1** and **RStudio**.  
+For Dependencies please check the individual scripts
+
+Plots and outputs are saved to the `Outputs/` directory.
+
+---
+
+### Credits
+The analysis was performed collaboratively with all group members participating.
+
+
+
